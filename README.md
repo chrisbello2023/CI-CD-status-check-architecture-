@@ -1,6 +1,6 @@
 # CI/CD troubleshooting sample
 
-**Synthetic training fixture:** These files are illustrative, deliberately imperfect examples. They are not a copy of EUNICE AI's live/private repository, actual GitHub settings, or real production logs. Verify all assumptions against the real repository before applying changes.
+**Synthetic training fixture:** These files are illustrative, deliberately imperfect examples. They are not a copy of a live/private repository, actual GitHub settings, or real production logs. Verify all assumptions against the real repository before applying changes.
 
 ## Scenario
 A pull request has passing lint and unit tests, but a required GitHub status check remains **Expected**. The sample workflow was renamed/restructured while the branch-rule snapshot still refers to an older check context. Event coverage, skipped jobs and concurrency are additional behaviours to investigate.
