@@ -1,0 +1,24 @@
+SYNTHETIC EXAMPLE LOG — fabricated for this exercise; not a real GitHub log.
+Repository: example/eunice-ai
+Pull request: #184 (illustrative)
+Head SHA: 7f3a9d2 (illustrative)
+
+Observed checks:
+  EUNICE AI Validation / lint              SUCCESS
+  EUNICE AI Validation / unit-tests        SUCCESS
+  EUNICE AI Validation / integration-tests SKIPPED
+  EUNICE AI Validation / validation-summary SUCCESS
+
+Branch protection:
+  Required status check: EUNICE AI CI / required-ci
+  State: Expected
+  Merge allowed: No
+
+Investigation leads, not proven conclusions:
+- Current workflow display name differs from the required context.
+- ci.yml runs integration-tests only for push events.
+- tests.yml has no pull_request trigger.
+- validation-summary does not explicitly validate every dependency result.
+- concurrency cancellation may affect overlapping runs on the same ref.
+
+Use controlled runs and workflow definitions to establish causation.

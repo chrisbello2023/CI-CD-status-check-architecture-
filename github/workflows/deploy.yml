@@ -1,0 +1,20 @@
+# SAFE PLACEHOLDER ONLY: this workflow does not deploy to any environment.
+name: EUNICE AI Deployment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: eunice-ai-deploy-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  deployment-readiness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Explain placeholder
+        run: |
+          echo "No production credentials or deployment targets are included."
+          echo "Only use real deployment steps in an authorised environment."
