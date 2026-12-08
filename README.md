@@ -23,13 +23,3 @@ npm test
 npm run test:integration
 ```
 
-## Exercise boundaries
-1. Preserve mandatory checks, review requirements and branch restrictions.
-2. Do not fix the issue by deleting or weakening a required check.
-3. Establish the exact status context emitted by each workflow/job.
-4. Test PR, push, skipped, failed and concurrent-run scenarios.
-5. Compare at least three remediation candidates before selecting one.
-6. Deployment is out of scope; its workflow is only a placeholder.
-
-## Evidence to capture
-Initial failure, root-cause evidence, candidate comparison, final workflow diff, test results, branch-rule comparison, performance observations and limitations.
