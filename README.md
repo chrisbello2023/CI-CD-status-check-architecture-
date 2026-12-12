@@ -33,3 +33,4 @@ npm run test:integration
 
 ## Evidence to capture
 Initial failure, root-cause evidence, candidate comparison, final workflow diff, test results, branch-rule comparison, performance observations and limitations.
+Demo change for the stuck-check PR.
